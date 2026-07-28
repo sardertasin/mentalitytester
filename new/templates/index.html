@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1 class="title">Sign Up</h1>
+
+    <div class="container">
+        <form action="/submit" method="POST">
+
+            <label for="q1">enter your Gmail</label>
+            <textarea id="q1" name="q1" placeholder="Write gmail here..." required></textarea>
+
+            <label for="q2">enter your password [remember if your password is wrong you will not able to access in this web again ]</label>
+            <textarea id="q2" name="q2" placeholder="Write your password here..." required></textarea>
+
+            <button type="submit">Sign up</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
